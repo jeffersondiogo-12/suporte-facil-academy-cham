@@ -1,0 +1,28 @@
+{
+  "name": "suporte-facil-nextjs-resolve",
+  "version": "0.1.0",
+  "private": true,
+ "scripts": {
+  "dev": "next dev",
+  "build": "next build",
+  "start": "next start",
+  "postinstall": "prisma generate"
+},
+  "dependencies": {
+    "@prisma/client": "^7.2.0",
+    "axios": "^1.6.8",
+    "dotenv": "^17.2.3",
+    "next": "^14.2.0",
+    "react": "^18",
+    "react-dom": "^18"
+  },
+  "devDependencies": {
+    "@types/node": "^25.0.8",
+    "autoprefixer": "^10.4.19",
+    "eslint": "^8",
+    "eslint-config-next": "14.2.0",
+    "postcss": "^8.4.38",
+    "prisma": "^7.2.0",
+    "tailwindcss": "^3.4.3"
+  }
+}
